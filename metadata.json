@@ -1,0 +1,5 @@
+{
+  "name": "Rent Slip Generator-LiveNetlify",
+  "description": "A simple application for landlords to generate monthly rent and electricity payment slips for their paying guests. It calculates the total amount due based on rent, electricity usage, and other charges.",
+  "requestFramePermissions": []
+}
